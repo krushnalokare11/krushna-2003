@@ -286,8 +286,3 @@ ul,ol{margin:0;padding:0;list-style:none}
   a[href^="http"]::after{content:" (" attr(href) ")";font-size:9pt;color:#555}
 }
 
-.refs{margin-top:18px;padding-top:14px;border-top:1px solid var(--line-2)}
-.refs-label{font-size:11.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--faint);margin:0 0 8px}
-.refs ol{list-style:decimal;padding-left:18px;margin:0}
-.refs li{font-size:13.5px;color:var(--soft);line-height:1.55;margin-bottom:7px}
-.refs-note{display:inline-block;margin-left:4px;font-size:11.5px;color:var(--accent);font-weight:500}
