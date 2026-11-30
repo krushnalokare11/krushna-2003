@@ -140,6 +140,11 @@ ul,ol{margin:0;padding:0;list-style:none}
 
 /* ---------- projects ---------- */
 .project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px}
+.project-subtitle{font-family:"Source Serif 4",serif;font-size:22px;margin:34px 0 14px}
+.coursework-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.thesis-project{margin-bottom:0}
+.thesis-project .project-body{padding:26px}
+.project-links{flex-wrap:wrap}
 .project{
   border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
   display:flex;flex-direction:column;background:#fff;
@@ -251,6 +256,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   .hero h1{font-size:38px}
   .tl-item{grid-template-columns:1fr;gap:6px;padding-left:26px}
   .tl-when{padding-top:0}
+  .coursework-grid{grid-template-columns:1fr}
 }
 
 @media (max-width:760px){
